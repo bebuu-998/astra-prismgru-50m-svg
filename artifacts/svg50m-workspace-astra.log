@@ -1,0 +1,63 @@
+[{"stream_name":"stdout","time":11.986175676,"data":"   4.2s wexhi/text-to-svg 1 90623 rows\n"}
+,{"stream_name":"stdout","time":17.535756888,"data":"   9.8s wexhi/text-to-svg 0 649538 rows\n"}
+,{"stream_name":"stdout","time":26.256173449,"data":"  18.5s xingxm/SVGX-Core-250k 1 27509 rows\n"}
+,{"stream_name":"stdout","time":27.203457829,"data":"  19.4s xingxm/SVGX-Core-250k 2 31018 rows\n"}
+,{"stream_name":"stdout","time":28.097931795,"data":"  20.3s xingxm/SVGX-Core-250k 0 20300 rows\n"}
+,{"stream_name":"stdout","time":29.973927837,"data":"  22.2s xingxm/SVGX-Core-250k 3 30009 rows\n"}
+,{"stream_name":"stdout","time":36.191908637,"data":"  28.4s starvector/text2svg-stack 0 154980 rows\n"}
+,{"stream_name":"stdout","time":39.312149975,"data":"  31.6s xingxm/SVGX-Core-250k 4 32509 rows\n"}
+,{"stream_name":"stdout","time":42.289790665,"data":"  32.6s xingxm/SVGX-Core-250k 5 27809 rows\n"}
+,{"stream_name":"stdout","time":93.807334184,"data":"  86.1s projected source sizes [740161, 169154, 154980]\n"}
+,{"stream_name":"stdout","time":100.789040866,"data":"  93.0s curation {'wexhi/text-to-svg': 5425, 'scenes': 1989, 'eightOrMore': 9918, 'longTargets': 7859, 'xingxm/SVGX-Core-250k': 9930, 'starvector/text2svg-stack': 8585, 'validationWithTargets': 4512, 'trainingRows': 23940} words 11592\n"}
+,{"stream_name":"stdout","time":103.04103331,"data":"  95.3s rank 0 Tesla T4 parameters 50538240\n"}
+,{"stream_name":"stdout","time":103.041080925,"data":"  95.3s rank 1 Tesla T4 parameters 50538240\n"}
+,{"stream_name":"stderr","time":109.171710365,"data":"/usr/local/lib/python3.13/dist-packages/torch/distributed/c10d_logger.py:83: UserWarning: barrier(): using the device under current context. You can specify `device_id` in `init_process_group` to mute this warning.\n"}
+,{"stream_name":"stderr","time":109.171785682,"data":"  return func(*args, **kwargs)\n"}
+,{"stream_name":"stdout","time":112.244759982,"data":" 104.5s step / seconds / mean loss / target tokens [1, 3.0671124969999823, 7.777057647705078, 29745]\n"}
+,{"stream_name":"stdout","time":207.331297572,"data":" 199.6s step / seconds / mean loss / target tokens [500, 98.06417534100001, 3.766877769112587, 15592725]\n"}
+,{"stream_name":"stdout","time":304.393379427,"data":" 296.6s step / seconds / mean loss / target tokens [1000, 195.10187392399996, 3.0065484046339988, 31242968]\n"}
+,{"stream_name":"stdout","time":401.963962846,"data":" 394.2s step / seconds / mean loss / target tokens [1500, 292.69732185600003, 2.5930165024672944, 46664900]\n"}
+,{"stream_name":"stdout","time":499.267404635,"data":" 491.5s step / seconds / mean loss / target tokens [2000, 389.97610929099994, 2.3525792196746917, 62284528]\n"}
+,{"stream_name":"stdout","time":596.744195374,"data":" 589.0s step / seconds / mean loss / target tokens [2500, 487.493146746, 2.1810347421335057, 77852784]\n"}
+,{"stream_name":"stdout","time":694.322491009,"data":" 686.6s step / seconds / mean loss / target tokens [3000, 585.061762007, 2.051392926148605, 93476439]\n"}
+,{"stream_name":"stdout","time":783.106219686,"data":" 775.4s validation [3450, 672.486655577, 107750801, 2.8043773720961123, 0.3984375, 512]\n"}
+,{"stream_name":"stdout","time":792.892069658,"data":" 785.1s step / seconds / mean loss / target tokens [3500, 683.603361687, 1.9557508574682954, 109289676]\n"}
+,{"stream_name":"stdout","time":890.165591598,"data":" 882.4s step / seconds / mean loss / target tokens [4000, 780.873402749, 1.8682803733080509, 124846052]\n"}
+,{"stream_name":"stdout","time":987.642865545,"data":" 979.9s step / seconds / mean loss / target tokens [4500, 878.352333365, 1.7953140922141675, 140511374]\n"}
+,{"stream_name":"stdout","time":1085.268585519,"data":"1077.5s step / seconds / mean loss / target tokens [5000, 975.973407019, 1.7316552286603955, 156084656]\n"}
+,{"stream_name":"stdout","time":1182.790741639,"data":"1175.0s step / seconds / mean loss / target tokens [5500, 1073.545852102, 1.677793271267829, 171872222]\n"}
+,{"stream_name":"stdout","time":1280.504603407,"data":"1272.7s step / seconds / mean loss / target tokens [6000, 1171.229883391, 1.6252345677011957, 187390908]\n"}
+,{"stream_name":"stdout","time":1378.46713643,"data":"1370.7s step / seconds / mean loss / target tokens [6500, 1269.203394018, 1.5788820707688396, 202948010]\n"}
+,{"stream_name":"stdout","time":1457.623133942,"data":"1449.9s validation [6900, 1347.071514071, 215663883, 2.9674567142246464, 0.380859375, 512]\n"}
+,{"stream_name":"stdout","time":1477.080043837,"data":"1469.3s step / seconds / mean loss / target tokens [7000, 1367.818755295, 1.5411596347245256, 218866025]\n"}
+,{"stream_name":"stdout","time":1574.973369467,"data":"1567.2s step / seconds / mean loss / target tokens [7500, 1465.698518123, 1.5021831953026354, 234468746]\n"}
+,{"stream_name":"stdout","time":1672.376619803,"data":"1664.6s step / seconds / mean loss / target tokens [8000, 1563.114401261, 1.466345589665696, 250245490]\n"}
+,{"stream_name":"stdout","time":1769.935381189,"data":"1762.2s step / seconds / mean loss / target tokens [8500, 1660.6899764260002, 1.4332799399758087, 265851274]\n"}
+,{"stream_name":"stdout","time":1867.598896504,"data":"1859.8s step / seconds / mean loss / target tokens [9000, 1758.305684432, 1.399383233299841, 281328120]\n"}
+,{"stream_name":"stdout","time":1965.091295528,"data":"1957.3s step / seconds / mean loss / target tokens [9500, 1855.7925105170002, 1.369947697022317, 297012022]\n"}
+,{"stream_name":"stdout","time":2062.792703228,"data":"2055.0s step / seconds / mean loss / target tokens [10000, 1953.514265635, 1.3423794359792955, 312601304]\n"}
+,{"stream_name":"stdout","time":2128.101836856,"data":"2120.3s validation [10325, 2017.4810455900001, 322558252, 3.1741801746288782, 0.50390625, 512]\n"}
+,{"stream_name":"stdout","time":2162.619556146,"data":"2154.9s step / seconds / mean loss / target tokens [10500, 2053.328841266, 1.3144111542347374, 327939949]\n"}
+,{"stream_name":"stdout","time":2260.656269962,"data":"2252.9s step / seconds / mean loss / target tokens [11000, 2151.363386768, 1.2879624102740888, 343361301]\n"}
+,{"stream_name":"stdout","time":2358.304803734,"data":"2350.5s step / seconds / mean loss / target tokens [11500, 2249.05229883, 1.2652858373518405, 359067120]\n"}
+,{"stream_name":"stdout","time":2456.043327309,"data":"2448.3s step / seconds / mean loss / target tokens [12000, 2346.783977582, 1.2432892387636432, 374585948]\n"}
+,{"stream_name":"stdout","time":2554.129980235,"data":"2546.4s step / seconds / mean loss / target tokens [12500, 2444.850617094, 1.2224305716787185, 390243763]\n"}
+,{"stream_name":"stdout","time":2652.319163768,"data":"2644.6s step / seconds / mean loss / target tokens [13000, 2543.068731646, 1.2015627870723122, 405835240]\n"}
+,{"stream_name":"stdout","time":2750.19780052,"data":"2742.4s step / seconds / mean loss / target tokens [13500, 2640.906979199, 1.1811600980128558, 421376005]\n"}
+,{"stream_name":"stdout","time":2800.537993535,"data":"2792.8s validation [13750, 2689.972946406, 429052778, 3.4910367950795376, 0.45703125, 512]\n"}
+,{"stream_name":"stdout","time":2849.329812336,"data":"2841.6s step / seconds / mean loss / target tokens [14000, 2740.063637195, 1.1626078815805294, 436944332]\n"}
+,{"stream_name":"stdout","time":2947.323610726,"data":"2939.6s step / seconds / mean loss / target tokens [14500, 2838.031313652, 1.144375946728368, 452441195]\n"}
+,{"stream_name":"stdout","time":3045.173250714,"data":"3037.4s step / seconds / mean loss / target tokens [15000, 2935.929432883, 1.126766394446251, 468058058]\n"}
+,{"stream_name":"stdout","time":3143.09279296,"data":"3135.3s step / seconds / mean loss / target tokens [15500, 3033.809773708, 1.1107043660061298, 483814464]\n"}
+,{"stream_name":"stdout","time":3241.254236626,"data":"3233.5s step / seconds / mean loss / target tokens [16000, 3132.005135819, 1.0956521602708127, 499352991]\n"}
+,{"stream_name":"stdout","time":3339.137945803,"data":"3331.4s step / seconds / mean loss / target tokens [16500, 3229.873263166, 1.081807420672817, 515012583]\n"}
+,{"stream_name":"stdout","time":3437.222439827,"data":"3429.5s step / seconds / mean loss / target tokens [17000, 3327.929276479, 1.0677068684537423, 530714378]\n"}
+,{"stream_name":"stdout","time":3471.755662972,"data":"3464.0s step / seconds / mean loss / target tokens [17175, 3362.463167811, 1.0619753191884156, 536068599]\n"}
+,{"stream_name":"stdout","time":3482.424882137,"data":"3474.7s exported 50538240 3.784148979218655 0.4795582251501647 {'wexhi/text-to-svg': 5425, 'scenes': 1989, 'eightOrMore': 9918, 'longTargets': 7859, 'xingxm/SVGX-Core-250k': 9930, 'starvector/text2svg-stack': 8585, 'validationWithTargets': 4512, 'trainingRows': 23940}\n"}
+,{"stream_name":"stderr","time":3487.438601553,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3487.438640125,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3487.688600692,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3487.688620302,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3488.478440375,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3489.568847933,"data":"[NbConvertApp] Writing 491382 bytes to __results__.html\n"}
+]

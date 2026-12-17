@@ -1,0 +1,60 @@
+[{"stream_name":"stdout","time":7.299853044,"data":"   0.3s 2.11.0+cu130 Tesla T4\n"}
+,{"stream_name":"stdout","time":8.321671604,"data":"   1.3s trainable parameters 15337536\n"}
+,{"stream_name":"stdout","time":10.339740764,"data":"   3.3s parquet 1 90623\n"}
+,{"stream_name":"stdout","time":12.025669802,"data":"   5.0s parquet 0 649538\n"}
+,{"stream_name":"stdout","time":26.525775552,"data":"  19.5s training only 1738 10038 102360 val 5161 word count 16384\n"}
+,{"stream_name":"stdout","time":33.408903535,"data":"  26.4s train budget 1160\n"}
+,{"stream_name":"stdout","time":36.208642021,"data":"  29.2s 1 loss 7.451171398162842 lr 6e-05 s/step 2.799760325999955\n"}
+,{"stream_name":"stdout","time":41.534050694,"data":"  34.5s 100 loss 3.956793274542298 lr 0.0006539913047337231 s/step 0.08125176368999973\n"}
+,{"stream_name":"stdout","time":63.214620131,"data":"  56.2s 500 loss 1.7831906127929686 lr 0.001498495934013437 s/step 0.05961148605599999\n"}
+,{"stream_name":"stdout","time":91.421279902,"data":"  84.4s 1000 loss 1.5162745666503907 lr 0.0014930655213854142 s/step 0.05801232821499997\n"}
+,{"stream_name":"stdout","time":120.962283535,"data":" 114.0s 1500 loss 1.4243255615234376 lr 0.0014831723883858294 s/step 0.05836889425199998\n"}
+,{"stream_name":"stdout","time":150.478960398,"data":" 143.5s 2000 loss 1.3663291931152344 lr 0.0014687506970620671 s/step 0.058535030411499975\n"}
+,{"stream_name":"stdout","time":179.587982503,"data":" 172.6s 2500 loss 1.339745330810547 lr 0.0014504835800845115 s/step 0.0584716377748\n"}
+,{"stream_name":"stdout","time":208.820451837,"data":" 201.8s 3000 loss 1.297825164794922 lr 0.0014281172600348695 s/step 0.05847052658433332\n"}
+,{"stream_name":"stdout","time":237.954790048,"data":" 231.0s 3500 loss 1.2760358428955079 lr 0.0014019370528712343 s/step 0.05844167522999999\n"}
+,{"stream_name":"stdout","time":267.07498208,"data":" 260.1s 4000 loss 1.258905487060547 lr 0.0013720583519447843 s/step 0.05841651363324999\n"}
+,{"stream_name":"stdout","time":268.221390741,"data":" 261.2s held out [4000, 233.66605453299996, 1.883668303489685]\n"}
+,{"stream_name":"stdout","time":297.362370217,"data":" 290.4s 4500 loss 1.2288235473632811 lr 0.0013372906558744083 s/step 0.05865630563177777\n"}
+,{"stream_name":"stdout","time":326.479859568,"data":" 319.5s 5000 loss 1.212603759765625 lr 0.0013004467063128188 s/step 0.058614186232599993\n"}
+,{"stream_name":"stdout","time":355.58589617,"data":" 348.6s 5500 loss 1.1946509552001954 lr 0.001260575909371066 s/step 0.05857762923672726\n"}
+,{"stream_name":"stdout","time":384.728279244,"data":" 377.7s 6000 loss 1.177584457397461 lr 0.0012178470805625573 s/step 0.05855322715799999\n"}
+,{"stream_name":"stdout","time":413.847600051,"data":" 406.9s 6500 loss 1.171106414794922 lr 0.001172548057593567 s/step 0.0585290253096923\n"}
+,{"stream_name":"stdout","time":442.976692782,"data":" 436.0s 7000 loss 1.1477869415283204 lr 0.001124991205362513 s/step 0.05850967447885713\n"}
+,{"stream_name":"stdout","time":472.095814542,"data":" 465.1s 7500 loss 1.1343382263183595 lr 0.001075435161147931 s/step 0.058491591642133335\n"}
+,{"stream_name":"stdout","time":501.22805576,"data":" 494.2s 8000 loss 1.1194940948486327 lr 0.0010242141645117747 s/step 0.05847739927412499\n"}
+,{"stream_name":"stdout","time":502.358129137,"data":" 495.4s held out [8000, 467.81919419299993, 1.836327075958252]\n"}
+,{"stream_name":"stdout","time":531.546524615,"data":" 524.6s 8500 loss 1.0924134063720703 lr 0.0009694686798709978 s/step 0.05860442869470588\n"}
+,{"stream_name":"stdout","time":560.681248952,"data":" 553.7s 9000 loss 1.0779932403564454 lr 0.0009157921315092271 s/step 0.058585818921666664\n"}
+,{"stream_name":"stdout","time":589.850386975,"data":" 582.9s 9500 loss 1.0582467651367187 lr 0.0008614160501555314 s/step 0.05857278969189473\n"}
+,{"stream_name":"stdout","time":619.027446953,"data":" 612.0s 10000 loss 1.0361490631103516 lr 0.000806632939533478 s/step 0.0585618579845\n"}
+,{"stream_name":"stdout","time":648.174001048,"data":" 641.2s 10500 loss 1.0150863647460937 lr 0.0007519397837805918 s/step 0.05854905954438095\n"}
+,{"stream_name":"stdout","time":677.29595921,"data":" 670.3s 11000 loss 0.9947567749023437 lr 0.0006975962351344166 s/step 0.05853517762390909\n"}
+,{"stream_name":"stdout","time":706.409286159,"data":" 699.4s 11500 loss 0.9849629974365235 lr 0.0006439850988429002 s/step 0.0585217681367826\n"}
+,{"stream_name":"stdout","time":730.841321584,"data":" 723.9s held out [11900, 696.305608649, 1.8819148540496826]\n"}
+,{"stream_name":"stdout","time":736.670451565,"data":" 729.7s 12000 loss 0.9695520782470703 lr 0.0005913234403468123 s/step 0.05860512574883333\n"}
+,{"stream_name":"stdout","time":765.773237214,"data":" 758.8s 12500 loss 0.93770751953125 lr 0.0005380902582395215 s/step 0.05858914670368\n"}
+,{"stream_name":"stdout","time":794.908219848,"data":" 787.9s 13000 loss 0.7786228942871094 lr 0.0004884961976474804 s/step 0.05857687636046154\n"}
+,{"stream_name":"stdout","time":824.023461244,"data":" 817.0s 13500 loss 0.7663466644287109 lr 0.0004409020027484392 s/step 0.058564044979777775\n"}
+,{"stream_name":"stdout","time":853.152783685,"data":" 846.2s 14000 loss 0.7464884185791015 lr 0.000395569375803126 s/step 0.05855313635828571\n"}
+,{"stream_name":"stdout","time":882.261247946,"data":" 875.3s 14500 loss 0.7430795288085937 lr 0.0003528017003655614 s/step 0.05854154130972414\n"}
+,{"stream_name":"stdout","time":911.382371035,"data":" 904.4s 15000 loss 0.7347705841064454 lr 0.0003128484531984277 s/step 0.05853156822813334\n"}
+,{"stream_name":"stdout","time":940.519175219,"data":" 933.5s 15500 loss 0.7211911010742188 lr 0.00027593703595415244 s/step 0.058523244305225805\n"}
+,{"stream_name":"stdout","time":964.942190359,"data":" 958.0s held out [15900, 930.3966615410001, 1.9699174165725708]\n"}
+,{"stream_name":"stdout","time":970.766577133,"data":" 963.8s 16000 loss 0.7093379974365235 lr 0.00024235950690575705 s/step 0.058584854399499994\n"}
+,{"stream_name":"stdout","time":999.895303203,"data":" 992.9s 16500 loss 0.691800537109375 lr 0.00021116303693448935 s/step 0.058574930186121206\n"}
+,{"stream_name":"stdout","time":1029.004419485,"data":"1022.0s 17000 loss 0.6712552642822266 lr 0.00018492693482845043 s/step 0.058564442669588226\n"}
+,{"stream_name":"stdout","time":1058.139002065,"data":"1051.1s 17500 loss 0.6748345184326172 lr 0.00016253903741493783 s/step 0.05855600028885713\n"}
+,{"stream_name":"stdout","time":1087.259608474,"data":"1080.3s 18000 loss 0.6659539794921875 lr 0.00014415642459497804 s/step 0.05854726067455555\n"}
+,{"stream_name":"stdout","time":1116.39497619,"data":"1109.4s 18500 loss 0.6530325317382812 lr 0.00012989231987311383 s/step 0.058539783726486494\n"}
+,{"stream_name":"stdout","time":1145.514977997,"data":"1138.5s 19000 loss 0.6516006469726563 lr 0.00011982820085426993 s/step 0.05853189926394737\n"}
+,{"stream_name":"stdout","time":1174.658085598,"data":"1167.7s 19500 loss 0.6471147918701172 lr 0.00011403828718680996 s/step 0.058525600250871786\n"}
+,{"stream_name":"stdout","time":1199.116917591,"data":"1192.1s final validation loss 2.0779783725738525\n"}
+,{"stream_name":"stdout","time":1201.906655591,"data":"1194.9s {'paramCount': 15337536, 'valLoss': 2.0779783725738525, 'validSvgRate': 0.9205580313892656, 'trainMinutes': 19.40953949975, 'kaggleKernel': 'kaiferen/svg15m-workspace-astra', 'curve': [[4000, 233.66605453299996, 1.883668303489685], [8000, 467.81919419299993, 1.836327075958252], [11900, 696.305608649, 1.8819148540496826], [15900, 930.3966615410001, 1.9699174165725708], [19900, 1164.572369985, 2.0779783725738525]], 'validationRows': 5161, 'validationStart': 735000, 'steps': 19900, 'device': 'Tesla T4', 'wallSeconds': 1194.917222194}\n"}
+,{"stream_name":"stderr","time":1207.749086341,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1207.749120025,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1207.969350141,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1207.969374641,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1208.729190844,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1209.686748791,"data":"[NbConvertApp] Writing 373227 bytes to __results__.html\n"}
+]
