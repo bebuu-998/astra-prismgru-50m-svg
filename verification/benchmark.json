@@ -1,0 +1,339 @@
+{
+  "summary": {
+    "weightSHA256": "9e4e72cf3bb3ccb8cfa372ed679321436cf197fe72e175197d9d9228a2552be0",
+    "loadMs": 320.2642,
+    "prompts": 18,
+    "meanMs": 220.27398333333338,
+    "medianMs": 211.78080000000023,
+    "maxMs": 321.5834,
+    "under1000": 18,
+    "distinctOutputs": 18,
+    "atLeastEightShapes": 18,
+    "multicolor": 18,
+    "hitLimit": 0
+  },
+  "runs": [
+    {
+      "file": "01.svg",
+      "prompt": "a red rocket in space",
+      "words": 5,
+      "wallMs": 221.69150000000008,
+      "shapes": 8,
+      "distinctShapes": 8,
+      "palette": [
+        "#ff0000",
+        "#808080",
+        "#ffffff",
+        "#008000",
+        "#000000"
+      ],
+      "tokensGenerated": 78,
+      "latencyMs": 220.65
+    },
+    {
+      "file": "02.svg",
+      "prompt": "shark in open sea",
+      "words": 4,
+      "wallMs": 230.65009999999995,
+      "shapes": 8,
+      "distinctShapes": 8,
+      "palette": [
+        "#000080",
+        "#696969",
+        "#000000",
+        "#a0522d",
+        "#808080"
+      ],
+      "tokensGenerated": 96,
+      "latencyMs": 230.38
+    },
+    {
+      "file": "03.svg",
+      "prompt": "a yellow sun over blue ocean",
+      "words": 6,
+      "wallMs": 199.58780000000002,
+      "shapes": 10,
+      "distinctShapes": 8,
+      "palette": [
+        "#00008b",
+        "#ffff00",
+        "#add8e6",
+        "#000000",
+        "#ffd700",
+        "#008000"
+      ],
+      "tokensGenerated": 90,
+      "latencyMs": 199.46
+    },
+    {
+      "file": "04.svg",
+      "prompt": "a castle on a hilltop",
+      "words": 5,
+      "wallMs": 211.68010000000004,
+      "shapes": 8,
+      "distinctShapes": 6,
+      "palette": [
+        "#808080",
+        "#000000",
+        "#a9a9a9",
+        "#008000"
+      ],
+      "tokensGenerated": 95,
+      "latencyMs": 211.55
+    },
+    {
+      "file": "05.svg",
+      "prompt": "a red sports car",
+      "words": 4,
+      "wallMs": 206.32089999999994,
+      "shapes": 8,
+      "distinctShapes": 8,
+      "palette": [
+        "#ff0000",
+        "#000000",
+        "#add8e6",
+        "#ffffff"
+      ],
+      "tokensGenerated": 84,
+      "latencyMs": 206.15
+    },
+    {
+      "file": "06.svg",
+      "prompt": "a lighthouse at sunset",
+      "words": 4,
+      "wallMs": 171.31279999999992,
+      "shapes": 8,
+      "distinctShapes": 7,
+      "palette": [
+        "#006400",
+        "#f4a460",
+        "#90ee90",
+        "#ff0000",
+        "#00ff00",
+        "#a52a2a"
+      ],
+      "tokensGenerated": 79,
+      "latencyMs": 171.18
+    },
+    {
+      "file": "07.svg",
+      "prompt": "a green pine tree",
+      "words": 4,
+      "wallMs": 216.70810000000006,
+      "shapes": 8,
+      "distinctShapes": 8,
+      "palette": [
+        "#8b4513",
+        "#000000",
+        "#ffd700",
+        "#ff0000",
+        "#008000"
+      ],
+      "tokensGenerated": 103,
+      "latencyMs": 216.6
+    },
+    {
+      "file": "08.svg",
+      "prompt": "a sailboat on calm water",
+      "words": 5,
+      "wallMs": 208.8822,
+      "shapes": 8,
+      "distinctShapes": 8,
+      "palette": [
+        "#1e90ff",
+        "#ffffff",
+        "#000000",
+        "#a52a2a",
+        "#ffa500",
+        "#e2f3fb"
+      ],
+      "tokensGenerated": 94,
+      "latencyMs": 208.67
+    },
+    {
+      "file": "09.svg",
+      "prompt": "a red rocket launching into a dark starry night sky with bright orange exhaust flames and a yellow moon",
+      "words": 19,
+      "wallMs": 204.99220000000014,
+      "shapes": 9,
+      "distinctShapes": 9,
+      "palette": [
+        "#00008b",
+        "#ffffff",
+        "#ffff00",
+        "#000000",
+        "#ffa500",
+        "#1e90ff"
+      ],
+      "tokensGenerated": 99,
+      "latencyMs": 204.77
+    },
+    {
+      "file": "10.svg",
+      "prompt": "a white sailboat with a blue sail floating on calm ocean water under a sunset sky with clouds",
+      "words": 18,
+      "wallMs": 321.5834,
+      "shapes": 8,
+      "distinctShapes": 8,
+      "palette": [
+        "#1e90ff",
+        "#d3d3d3",
+        "#000000",
+        "#010101",
+        "#989898",
+        "#ffffff"
+      ],
+      "tokensGenerated": 144,
+      "latencyMs": 321.37
+    },
+    {
+      "file": "11.svg",
+      "prompt": "a stone castle with twin towers on a green hill under a cloudy gray sky",
+      "words": 15,
+      "wallMs": 220.6610999999998,
+      "shapes": 8,
+      "distinctShapes": 8,
+      "palette": [
+        "#808800",
+        "#7baaae",
+        "#cdc4cc",
+        "#3d88ae",
+        "#a57939",
+        "#333333",
+        "#758e3c",
+        "#a96d7c"
+      ],
+      "tokensGenerated": 120,
+      "latencyMs": 220.48
+    },
+    {
+      "file": "12.svg",
+      "prompt": "a white lighthouse with red stripes on a rocky island to the left of a tiny sailboat, beneath a yellow sun and white clouds",
+      "words": 24,
+      "wallMs": 212.8098,
+      "shapes": 15,
+      "distinctShapes": 14,
+      "palette": [
+        "#ff0000",
+        "#808080",
+        "#000000"
+      ],
+      "tokensGenerated": 158,
+      "latencyMs": 212.65
+    },
+    {
+      "file": "13.svg",
+      "prompt": "a bright red sports car with two black wheels and shiny blue windows parked on a road with green trees behind it",
+      "words": 22,
+      "wallMs": 294.1371000000004,
+      "shapes": 12,
+      "distinctShapes": 12,
+      "palette": [
+        "#c1bebb",
+        "#007847",
+        "#426369",
+        "#ae4581",
+        "#fc9955",
+        "#84ba46",
+        "#5d4355",
+        "#e39d74",
+        "#d7a25b",
+        "#fc7835",
+        "#ffffff",
+        "#a4e7e7"
+      ],
+      "tokensGenerated": 267,
+      "latencyMs": 294
+    },
+    {
+      "file": "14.svg",
+      "prompt": "a gray shark with a white belly swimming to the right under blue ocean waves, with three small orange fish and bubbles",
+      "words": 22,
+      "wallMs": 192.26179999999977,
+      "shapes": 8,
+      "distinctShapes": 8,
+      "palette": [
+        "#ffffff",
+        "#5470ff",
+        "#000080",
+        "#80747e",
+        "#dfdfae",
+        "#2d2d32",
+        "#262828",
+        "#323232",
+        "#325454"
+      ],
+      "tokensGenerated": 119,
+      "latencyMs": 192.15
+    },
+    {
+      "file": "15.svg",
+      "prompt": "a snow covered mountain behind a blue lake with dark green pine trees on the left and a yellow sun on the right",
+      "words": 23,
+      "wallMs": 174.5282000000002,
+      "shapes": 8,
+      "distinctShapes": 8,
+      "palette": [
+        "#32cd32",
+        "#ffa500",
+        "#000000",
+        "#ffffff"
+      ],
+      "tokensGenerated": 94,
+      "latencyMs": 174.43
+    },
+    {
+      "file": "16.svg",
+      "prompt": "a yellow crescent moon and white stars above a little brown house with a red roof, two glowing windows and a green lawn",
+      "words": 23,
+      "wallMs": 284.04060000000027,
+      "shapes": 10,
+      "distinctShapes": 10,
+      "palette": [
+        "#bf3600",
+        "#d33125",
+        "#ffffff",
+        "#2d3642",
+        "#492d3d",
+        "#ffc100",
+        "#ff7b6b",
+        "#595b5b",
+        "#d87d93"
+      ],
+      "tokensGenerated": 257,
+      "latencyMs": 283.94
+    },
+    {
+      "file": "17.svg",
+      "prompt": "a tall brown tree with round green leaves and shiny red apples growing on a grassy hill under two white clouds",
+      "words": 21,
+      "wallMs": 181.20249999999987,
+      "shapes": 9,
+      "distinctShapes": 9,
+      "palette": [
+        "#8b4513",
+        "#008000",
+        "#cd853f",
+        "#ff0000"
+      ],
+      "tokensGenerated": 89,
+      "latencyMs": 181.1
+    },
+    {
+      "file": "18.svg",
+      "prompt": "a small red hot air balloon with yellow stripes and a brown basket flying above green hills in a clear blue sky",
+      "words": 22,
+      "wallMs": 211.88150000000041,
+      "shapes": 8,
+      "distinctShapes": 8,
+      "palette": [
+        "#ffffff",
+        "#000000",
+        "#c49a00",
+        "#00005b"
+      ],
+      "tokensGenerated": 158,
+      "latencyMs": 211.78
+    }
+  ]
+}

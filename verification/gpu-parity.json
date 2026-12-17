@@ -1,0 +1,18 @@
+{
+  "parameters": 50538240,
+  "weightSHA256": "9e4e72cf3bb3ccb8cfa372ed679321436cf197fe72e175197d9d9228a2552be0",
+  "device": "Tesla T4",
+  "logits": 1048576,
+  "maxAbs": 9.918212890625e-05,
+  "meanAbs": 5.238543508312432e-06,
+  "rms": 7.15700252840179e-06,
+  "top1Matches": 512,
+  "steps": 512,
+  "cpuTorchMaxAbs": 7.43865966796875e-05,
+  "leafTypes": [
+    "Embedding",
+    "GRU",
+    "LayerNorm",
+    "Linear"
+  ]
+}

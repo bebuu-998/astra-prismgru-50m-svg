@@ -1,0 +1,132 @@
+{
+  "version": "145.0.7632.6",
+  "rows": [
+    {
+      "file": "01.svg",
+      "visible": 86850,
+      "distinctRGBA": 545,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "02.svg",
+      "visible": 316800,
+      "distinctRGBA": 233,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "03.svg",
+      "visible": 316800,
+      "distinctRGBA": 1146,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "04.svg",
+      "visible": 79718,
+      "distinctRGBA": 281,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "05.svg",
+      "visible": 17782,
+      "distinctRGBA": 395,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "06.svg",
+      "visible": 316800,
+      "distinctRGBA": 59,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "07.svg",
+      "visible": 23770,
+      "distinctRGBA": 920,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "08.svg",
+      "visible": 316800,
+      "distinctRGBA": 581,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "09.svg",
+      "visible": 316800,
+      "distinctRGBA": 400,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "10.svg",
+      "visible": 316800,
+      "distinctRGBA": 590,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "11.svg",
+      "visible": 114974,
+      "distinctRGBA": 692,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "12.svg",
+      "visible": 92062,
+      "distinctRGBA": 420,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "13.svg",
+      "visible": 141850,
+      "distinctRGBA": 1288,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "14.svg",
+      "visible": 316800,
+      "distinctRGBA": 635,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "15.svg",
+      "visible": 9004,
+      "distinctRGBA": 540,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "16.svg",
+      "visible": 10666,
+      "distinctRGBA": 656,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "17.svg",
+      "visible": 142574,
+      "distinctRGBA": 435,
+      "xml": true,
+      "rendered": true
+    },
+    {
+      "file": "18.svg",
+      "visible": 316800,
+      "distinctRGBA": 466,
+      "xml": true,
+      "rendered": true
+    }
+  ],
+  "errors": []
+}
