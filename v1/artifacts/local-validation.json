@@ -1,0 +1,12 @@
+{
+  "split": [
+    735000,
+    740161
+  ],
+  "rows": 5161,
+  "validXml": 5161,
+  "nonempty": 5160,
+  "hitLimit": 7,
+  "validSvgRate": 1.0,
+  "weightSHA256": "77dfbb5229f17ba9aa8b30367b132d40e2980e2ed66c0d895549f66786704aa4"
+}
